@@ -1,0 +1,15 @@
+/* Arabic font and right-to-left layout refinements. */
+html[dir="rtl"] body { font-family: "Tajawal", "DM Sans", Arial, sans-serif; }
+html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 { font-family: "Tajawal", "DM Sans", sans-serif; letter-spacing: 0; }
+html[dir="rtl"] .hero h1 { line-height: 1.14; }
+html[dir="rtl"] .hero-kicker, html[dir="rtl"] .eyebrow { letter-spacing: .035em; }
+html[dir="rtl"] .navigation a::after { transform-origin: right; }
+html[dir="rtl"] .hero-coordinate { direction: ltr; }
+html[dir="rtl"] .landmark-image span { inset-inline: auto 14px; }
+html[dir="rtl"] .about-seal { transform: rotate(-8deg); }
+html[dir="rtl"] .hero-copy { margin-inline-start: max(32px,calc((100vw - var(--container))/2)); margin-inline-end: 0; }
+@media (max-width: 620px) {
+  html[dir="rtl"] .hero-copy { margin: 50px 21px 0; }
+  html[dir="rtl"] .footer-grid > div:first-child { grid-column: 1 / -1; }
+  html[dir="rtl"] .footer-column:last-child { grid-column: auto; }
+}
